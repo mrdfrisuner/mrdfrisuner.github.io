@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧姜黄谍_欧姜黄谍品牌官网_欧姜黄谍产品资讯</title>
+<meta name="description" content="欧姜黄谍专注于欧姜黄谍系列产品研发与品牌服务，提供欧姜黄谍配方解析、产品资讯、门店咨询与用户口碑，现正全面接受加盟与合作洽谈。">
+<meta name="keywords" content="欧姜黄谍,欧姜黄谍品牌,欧姜黄谍产品,欧姜黄谍资讯">
+<meta name="author" content="欧姜黄谍">
+<meta name="theme-color" content="#0f4c5c">
+<link rel="canonical" href="https://www.oujianghuangdie.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "欧姜黄谍",
+  "alternateName": "欧姜黄谍官方",
+  "url": "https://www.oujianghuangdie.example/",
+  "logo": "https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&fit=crop&w=200&q=60",
+  "description": "欧姜黄谍品牌官网，提供欧姜黄谍系列产品、配方解析、行业资讯与门店加盟服务。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "滨江区江陵路 88 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-880-1699",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f4c5c;
+  --brand-2:#1b7a86;
+  --accent:#e07a3f;
+  --accent-soft:#fbe6d8;
+  --ink:#1c2b30;
+  --muted:#5a6b71;
+  --line:#dbe5e7;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,76,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#eaf6f7;
+  font-size:.84rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:space-between;align-items:center;}
+.topbar a:hover{color:#fff;text-decoration:underline;}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand);letter-spacing:.04em;}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .25s ease,color .25s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+
+/* 首屏 */
+.hero{
+  position:relative;
+  background:radial-gradient(120% 120% at 12% 10%,#e7f3f4 0%,#f4f8f8 55%,#fdf5ef 100%);
+  overflow:hidden;
+  padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(224,122,63,.20),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.tag{
+  display:inline-block;background:var(--accent-soft);color:#a3511f;font-size:.78rem;
+  padding:.26rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.08em;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.9rem);color:var(--brand);}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--muted);max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(15,76,92,.18);
+  transform:rotate(1.2deg);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  border-top:1px dashed var(--line);padding-top:1.2rem;max-width:34rem;
+}
+.stats div strong{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--accent);}
+.stats div span{font-size:.82rem;color:var(--muted);}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .eyebrow{color:var(--accent);font-size:.8rem;letter-spacing:.18em;font-weight:700;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.4rem,3.2vw,2.05rem);color:var(--brand);margin-top:.3rem;}
+.section-head p{color:var(--muted);}
+
+/* 特点卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 1px 2px rgba(15,76,92,.05);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(15,76,92,.14);border-color:#bfdcdf;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#a3511f;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{font-size:1.06rem;color:var(--brand);}
+.card p{font-size:.92rem;color:var(--muted);margin:0;}
+
+/* 产品筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem;align-items:center;}
+.search-row input[type="search"]{
+  flex:1 1 240px;padding:.62rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-row input::placeholder{color:#9aa9ad;}
+.search-row .hint{font-size:.82rem;color:var(--muted);}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.product:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(15,76,92,.14);}
+.product figure{margin:0;aspect-ratio:16/11;overflow:hidden;background:#e8f1f2;}
+.product figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.product:hover figure img{transform:scale(1.06);}
+.product .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.badge{display:inline-block;font-size:.74rem;padding:.16rem .6rem;border-radius:999px;background:#e8f3f4;color:var(--brand);align-self:flex-start;}
+.product h3{font-size:1.02rem;margin:0;color:var(--ink);}
+.product p{font-size:.88rem;color:var(--muted);margin:0;flex:1;}
+.product .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted);}
+.react{display:flex;gap:.5rem;}
+.react button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+  font-size:.8rem;color:var(--muted);cursor:pointer;transition:all .2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.react button:hover{border-color:var(--accent);color:var(--accent);}
+.react button.liked{background:var(--accent-soft);border-color:var(--accent);color:#a3511f;font-weight:600;}
+.react button.saved{background:#e8f3f4;border-color:var(--brand-2);color:var(--brand);font-weight:600;}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* 资讯时间线 */
+.timeline{position:relative;margin-left:.6rem;padding-left:1.5rem;border-left:2px solid var(--line);}
+.timeline li{list-style:none;margin-bottom:1.5rem;position:relative;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.94rem;top:.45rem;width:10px;height:10px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline .date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.timeline h3{font-size:1rem;margin:.15rem 0 .3rem;color:var(--brand);}
+.timeline p{font-size:.9rem;color:var(--muted);margin:0;}
+.timeline{list-style:none;margin:0;}
+
+/* 口碑 */
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.quote{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;
+  position:relative;transition:transform .28s,box-shadow .28s;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.quote p{font-size:.92rem;color:var(--ink);}
+.quote .who{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:.5rem;}
+.avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700;}
+
+/* FAQ */
+.faq{max-width:820px;}
+.acc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;}
+.acc-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.acc-q .plus{font-size:1.1rem;color:var(--accent);transition:transform .25s;}
+.acc.open .acc-q .plus{transform:rotate(45deg);}
+.acc-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.acc-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.9rem;color:var(--muted);}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,2.4rem);align-items:start;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2rem);box-shadow:var(--shadow);}
+.info-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+.info-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:var(--muted);}
+.info-list .k{color:var(--brand);font-weight:700;min-width:64px;}
+form .field{margin-bottom:.9rem;}
+form label{display:block;font-size:.84rem;color:var(--muted);margin-bottom:.28rem;}
+form input,form textarea,form select{
+  width:100%;padding:.66rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fbfdfd;
+}
+form textarea{min-height:104px;resize:vertical;}
+.form-msg{font-size:.85rem;color:var(--brand-2);min-height:1.2em;}
+
+/* 页脚 */
+footer.site{background:var(--ink);color:#c4d3d6;padding:2.4rem 0 1.4rem;font-size:.88rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+footer.site a{color:#c4d3d6;transition:color .2s;}
+footer.site a:hover{color:var(--accent);}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fa5aa;text-align:center;}
+
+/* toast & 返回顶部 */
+.toast{
+  position:fixed;left:50%;bottom:6.5rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{transform:none;max-width:560px;}
+  .contact-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;gap:.1rem;
+    box-shadow:0 12px 24px rgba(15,76,92,.10);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem 1rem;border-radius:10px;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:1.65rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>欧姜黄谍 · 原料溯源与配方研发中心</span>
+    <span>咨询热线：<a href="tel:4008801699">400-880-1699</a>　服务时段 09:00–20:00</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">欧姜黄谍<span>·</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌概览</a></li>
+      <li><a href="#advantages">核心特点</a></li>
+      <li><a href="#products">产品系列</a></li>
+      <li><a href="#news">行业资讯</a></li>
+      <li><a href="#voices">用户口碑</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">合作咨询</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">欧姜黄谍 · 天然调性研究</span>
+        <h1 id="hero-title">欧姜黄谍：以原料溯源为核心的姜黄风味解决方案</h1>
+        <p class="lead">欧姜黄谍围绕姜黄原料的产地、批次与提取工艺建立完整档案，从田间到成品全程可追溯，为食品、饮品与日化客户提供稳定、透明、可复现的风味与色泽方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看欧姜黄谍产品系列</a>
+          <a class="btn btn-ghost" href="#contact">预约配方顾问</a>
+        </div>
+        <div class="stats">
+          <div><strong>12 年</strong><span>姜黄原料研究经验</span></div>
+          <div><strong>38 项</strong><span>批次检测指标</span></div>
+          <div><strong>2600+</strong><span>合作客户与门店</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&fit=crop&w=900&q=70" alt="欧姜黄谍精选姜黄根茎原料与研磨粉末的质检工作台" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌概览 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">欧姜黄谍是什么：一份写给原料的档案</h2>
+        <p>欧姜黄谍不是单一的商品名称，而是一套贯穿种植、采收、提取与复配的研究体系。我们相信，一款好的姜黄产品，答案往往藏在原料的履历里。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>产地履历清晰</h3>
+          <p>欧姜黄谍为每一批姜黄原料建立产地档案，记录种植海拔、土壤条件与采收时间，确保不同批次之间的风味走向可被解释。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>工艺参数可控</h3>
+          <p>低温研磨、超临界提取与膜分离工艺在欧姜黄谍体系中形成参数矩阵，让姜黄素含量与香气物质保持可复现的平衡。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>应用方案落地</h3>
+          <p>从饮品基底到烘焙预拌粉，欧姜黄谍提供适配不同载体的添加比例建议，帮助研发团队缩短从概念到样品的时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>全程留样可查</h3>
+          <p>每批欧姜黄谍成品均留样并保存检测数据，客户可凭批号查询理化指标与感官评审记录，处理售后问题有据可依。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心特点 -->
+  <section id="advantages" aria-labelledby="adv-title" style="background:#eef5f5;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Advantages</span>
+        <h2 id="adv-title">欧姜黄谍的三个坚持</h2>
+        <p>稳定压倒一切，透明带来信任。欧姜黄谍把这两句话写进了每一条生产线的作业规范。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">稳</div>
+          <h3>批次稳定性</h3>
+          <p>欧姜黄谍以年度合同锁定量源与工艺窗口，同一配方连续三个批次的关键指标波动控制在协议范围内，避免客户生产线反复调试。</p>
+        </article>
+        <article class="card">
+          <div class="ico">明</div>
+          <h3>检测透明度</h3>
+          <p>涉及农残、重金属、微生物与姜黄素含量的检测结果对签约客户开放查阅，欧姜黄谍的检测报告编号可逐项核对。</p>
+        </article>
+        <article class="card">
+          <div class="ico">新</div>
+          <h3>持续迭代</h3>
+          <p>欧姜黄谍研发团队每季度更新风味图谱库，围绕饮品、调味与日化三个方向发布新配比建议，保持产品方案的新鲜度。</p>
+        </article>
+        <article class="card">
+          <div class="ico">快</div>
+          <h3>响应速度</h3>
+          <p>常规样品申请在 48 小时内寄出，欧姜黄谍技术顾问提供在线复配答疑，协助客户完成小试到中试的衔接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section id="products" aria-labelledby="prod-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Products</span>
+        <h2 id="prod-title">欧姜黄谍产品系列</h2>
+        <p>按应用场景划分四条产品线，点击标签或输入关键词即可筛选查看。每款产品均附带推荐添加量与风味描述。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索产品名称或应用方向，例如：饮品、烘焙" aria-label="搜索欧姜黄谍产品">
+        <span class="hint" id="resultHint">共 8 款产品</span>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="产品分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="drink">饮品方向</button>
+        <button class="chip" data-cat="bake">烘焙方向</button>
+        <button class="chip" data-cat="daily">日化方向</button>
+        <button class="chip" data-cat="raw">原料粉体</button>
+      </div>
+
+      <div class="products" id="productsGrid">
+        <article class="product" data-cat="drink" data-name="欧姜黄谍 姜黄浓缩基底液">
+          <figure><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=70" alt="欧姜黄谍姜黄浓缩基底液成品瓶装展示" loading="lazy" width="700" height="480"></figure>
+          <div class="body">
+            <span class="badge">饮品方向</span>
+            <h3>欧姜黄谍 姜黄浓缩基底液</h3>
+            <p>建议稀释比例 1:18，风味偏向辛香暖调，适用于现制茶饮与气泡饮品，色泽稳定不易分层。</p>
+            <div class="meta">
+              <span>参考添加量 0.8%–1.5%</span>
+              <div class="react">
+                <button type="button" class="like" data-count="128">♥ <span>128</span></button>
+                <button type="button" class="save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="drink" data-name="欧姜黄谍 姜黄冷萃粉">
+          <figure><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=70" alt="欧姜黄谍姜黄冷萃粉冲泡效果展示" loading="lazy" width="700" height="480"></figure>
+          <div class="body">
+            <span class="badge">饮品方向</span>
+            <h3>欧姜黄谍 姜黄冷萃粉</h3>
+            <p>速溶型粉体，冷水 30 秒分散，适合便携冲泡装与联名礼盒，香气保留完整。</p>
+            <div class="meta">
+              <span>参考添加量 2–4 g/杯</span>
+              <div class="react">
+                <button type="button" class="like" data-count="96">♥ <span>96</span></button>
+                <button type="button" class="save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="bake" data-name="欧姜黄谍 烘焙预拌姜黄粉">
+          <figure><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="欧姜黄谍烘焙预拌姜黄粉制作的面包成品" loading="lazy" width="700" height="480"></figure>
+          <div class="body">
+            <span class="badge">烘焙方向</span>
+            <h3>欧姜黄谍 烘焙预拌姜黄粉</h3>
+            <p>耐高温工艺处理，烘烤后色相不暗沉，适合欧包、司康与贝果等品类，风味柔和。</p>
+            <div class="meta">
+              <span>参考添加量 1.2%–2%</span>
+              <div class="react">
+                <button type="button" class="like" data-count="74">♥ <span>74</span></button>
+                <button type="button" class="save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="bake" data-name="欧姜黄谍 黄油复配姜黄膏">
+          <figure><img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=700&q=70" alt="欧姜黄谍黄油复配姜黄膏在烘焙中的应用" loading="lazy" width="700" height="480"></figure>
+          <div class="body">
+            <span class="badge">烘焙方向</span>
+            <h3>欧姜黄谍 黄油复配姜黄膏</h3>
+            <p>油相载体，与油脂体系相容性好，用于夹心与抹面，色泽自然呈现暖黄色调。</p>
+            <div class="meta">
+              <span>参考添加量 3%–5%</span>
+              <div class="react">
+                <button type="button" class="like" data-count="58">♥ <span>58</span></button>
+                <button type="button" class="save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="daily" data-name="欧姜黄谍 水溶姜黄提取物">
+          <figure><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=70" alt="欧姜黄谍水溶姜黄提取物用于日化配方的展示" loading="lazy" width="700" height="480"></figure>
+          <div class="body">
+            <span class="badge">日化方向</span>
+            <h3>欧姜黄谍 水溶姜黄提取物</h3>
+            <p>澄清度高的液体提取物，水相易溶，适合洁面与爽肤水配方，体系兼容性经过验证。</p>
+            <div class="meta">
+              <span>参考添加量 0.1%–0.3%</span>
+              <div class="react">
+                <button type="button" class="like" data-count="41">♥ <span>41</span></button>
+                <button type="button" class="save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="daily" data-name="欧姜黄谍 香氛级姜黄精油">
+          <figure><img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=70" alt="欧姜黄谍香氛级姜黄精油瓶装展示" loading="lazy" width="700" height="480"></figure>
+          <div class="body">
+            <span class="badge">日化方向</span>
+            <h3>欧姜黄谍 香氛级姜黄精油</h3>
+            <p>通过低温蒸馏保留挥发性香气成分，前调清辛、后调温暖，适配香薰与洗手液产品。</p>
+            <div class="meta">
+              <span>参考添加量 0.05%–0.2%</span>
+              <div class="react">
+                <button type="button" class="like" data-count="63">♥ <span>63</span></button>
+                <button type="button" class="save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="raw" data-name="欧姜黄谍 姜黄超微粉">
+          <figure><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=70" alt="欧姜黄谍姜黄超微粉粉体细节" loading="lazy" width="700" height="480"></figure>
+          <div class="body">
+            <span class="badge">原料粉体</span>
+            <h3>欧姜黄谍 姜黄超微粉</h3>
+            <p>粒径 300 目以上，分散性良好，可作为基础原料用于各类复配，支持定制规格。</p>
+            <div class="meta">
+              <span>姜黄素含量 3%–5%</span>
+              <div class="react">
+                <button type="button" class="like" data-count="87">♥ <span>87</span></button>
+                <button type="button" class="save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="raw" data-name="欧姜黄谍 姜黄素标准化粉">
+          <figure><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=700&q=70" alt="欧姜黄谍姜黄素标准化粉实验室取样场景" loading="lazy" width="700" height="480"></figure>
+          <div class="body">
+            <span class="badge">原料粉体</span>
+            <h3>欧姜黄谍 姜黄素标准化粉</h3>
+            <p>按客户目标含量进行标准化配制，批次差异小，适合对指示成分有明确要求的项目。</p>
+            <div class="meta">
+              <span>支持 10%–95% 标准化</span>
+              <div class="react">
+                <button type="button" class="like" data-count="52">♥ <span>52</span></button>
+                <button type="button" class="save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业资讯 -->
+  <section id="news" aria-labelledby="news-title" style="background:#fdf7f2;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="news-title">欧姜黄谍行业观察</h2>
+        <p>原料价格、消费趋势与工艺革新的动态记录，帮助客户把握采购与研发节奏。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="date">2026 年 11 月</span>
+          <h3>姜黄原料产季结束，欧姜黄谍完成年度备货</h3>
+          <p>本季采收的姜黄根茎含水率整体偏低，适合低温研磨。欧姜黄谍已完成全年量源的锁定与留样，客户可提前预约明年的长期供货协议。</p>
+        </li>
+        <li>
+          <span class="date">2026 年 9 月</span>
+          <h3>复合辛香饮品走热，欧姜黄谍更新饮品风味图谱</h3>
+          <p>近三个月现制饮品渠道对“暖调辛香”的搜索量持续上升。欧姜黄谍风味库新增 6 组配比建议，覆盖茶饮、乳饮与气泡水三类载体。</p>
+        </li>
+        <li>
+          <span class="date">2026 年 7 月</span>
+          <h3>欧姜黄谍启动干燥工艺升级，香气保留率再提升</h3>
+          <p>新一代分段干燥线投入使用后，挥发性香气成分的保留水平明显改善。该工艺已应用于日化方向的水溶提取物与香氛精油产品线。</p>
+        </li>
+        <li>
+          <span class="date">2026 年 5 月</span>
+          <h3>烘焙渠道复配方案发布：欧姜黄谍推出油相姜黄膏</h3>
+          <p>针对油相体系容易出现色泽不均的问题，欧姜黄谍发布油相姜黄膏并公开基础配比表，支持客户申请小样测试。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 用户口碑 -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voices-title">来自合作方的真实反馈</h2>
+        <p>来自饮品、烘焙与日化领域的研发与采购人员，分享与欧姜黄谍合作的使用体验。</p>
+      </div>
+      <div class="testimonials">
+        <article class="quote">
+          <p>“欧姜黄谍的批次一致性让我们省掉了大半的复配调试时间，连续三批的色相几乎肉眼无差别，门店出品也稳定多了。”</p>
+          <div class="who"><span class="avatar">李</span><span>李工 · 连锁茶饮研发负责人</span></div>
+        </article>
+        <article class="quote">
+          <p>“申请样品第二天就寄到了，附带的添加比例建议写得很具体，我们直接拿去做了两轮小试，沟通效率很高。”</p>
+          <div class="who"><span class="avatar">周</span><span>周女士 · 烘焙工坊产品经理</span></div>
+        </article>
+        <article class="quote">
+          <p>“欧姜黄谍的水溶提取物澄清度不错，加到爽肤水里没有明显析出，检测报告也能逐项对上批号，采购流程很顺。”</p>
+          <div class="who"><span class="avatar">陈</span><span>陈先生 · 日化品牌供应链主管</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于欧姜黄谍的常见问题</h2>
+        <p>展开查看详细解答，仍有疑问可通过页面底部联系方式与顾问沟通。</p>
+      </div>
+      <div class="faq">
+        <div class="acc">
+          <button class="acc-q" type="button" aria-expanded="false">欧姜黄谍的原料产地如何确定？<span class="plus">+</span></button>
+          <div class="acc-a"><p>欧姜黄谍与固定种植基地签订年度协议，按海拔与土壤条件划分片区采收。每批原料入库时都会记录产地编号并留样，客户可凭批号回溯到具体片区。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-q" type="button" aria-expanded="false">欧姜黄谍的最小起订量是多少？<span class="plus">+</span></button>
+          <div class="acc-a"><p>原料粉体类产品常规起订量为 5 公斤，复配膏体与提取物类为 10 公斤。如处于打样阶段，可先申请 100 克级样品用于小试评估。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-q" type="button" aria-expanded="false">样品申请后多久能收到？<span class="plus">+</span></button>
+          <div class="acc-a"><p>确认地址与用途后，欧姜黄谍常规样品在 48 小时内寄出，国内多数地区 3 日内送达。定制规格样品需额外预留 5 个工作日。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-q" type="button" aria-expanded="false">能否提供定制配比与风味调整？<span class="plus">+</span></button>
+          <div class="acc-a"><p>可以。客户说明载体类型、目标色相与香气强度后，欧姜黄谍技术顾问会提供 2 至 3 组候选方案，并协助完成小试数据比对。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-q" type="button" aria-expanded="false">欧姜黄谍的产品如何储存？<span class="plus">+</span></button>
+          <div class="acc-a"><p>粉体类建议避光密封、置于 25℃ 以下干燥环境；提取物与精油类需低温避光保存。开封后应尽快用完，具体条件见随货标签。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contact-title" style="background:#eef5f5;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">与欧姜黄谍合作</h2>
+        <p>留下您的需求，欧姜黄谍配方顾问将在一个工作日内与您联系，提供样品与配比建议。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="panel" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cname">您的称呼</label>
+            <input id="cname" name="name" type="text" placeholder="例如：王先生" required>
+          </div>
+          <div class="field">
+            <label for="cphone">联系电话</label>
+            <input id="cphone" name="phone" type="tel" placeholder="用于接收样品信息" required>
+          </div>
+          <div class="field">
+            <label for="cdir">应用方向</label>
+            <select id="cdir" name="direction">
+              <option>饮品方向</option>
+              <option>烘焙方向</option>
+              <option>日化方向</option>
+              <option>原料粉体</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cmsg">需求描述</label>
+            <textarea id="cmsg" name="message" placeholder="请简单描述您的载体类型、目标添加量与期望色相。"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交咨询</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+        <div class="panel">
+          <h3 style="color:var(--brand);font-size:1.05rem;">联系欧姜黄谍</h3>
+          <ul class="info-list">
+            <li><span class="k">热线</span><span>400-880-1699（09:00–20:00）</span></li>
+            <li><span class="k">邮箱</span><span>service@oujianghuangdie.example</span></li>
+            <li><span class="k">地址</span><span>杭州市滨江区江陵路 88 号 欧姜黄谍研发中心</span></li>
+            <li><span class="k">样品</span><span>常规样品 48 小时内寄出，支持定制规格</span></li>
+          </ul>
+          <p style="margin-top:1.2rem;font-size:.88rem;color:var(--muted);">欧姜黄谍同时接受区域合作与联合研发项目洽谈，欢迎携带配方需求前来交流。</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;">
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享给同事</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>欧姜黄谍</h4>
+        <p style="max-width:26rem;">欧姜黄谍专注于姜黄原料的溯源研究与复配应用，为饮品、烘焙与日化客户提供稳定可查的欧姜黄谍产品与技术支持。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="foot-links">
+          <li><a href="#about">品牌概览</a></li>
+          <li><a href="#advantages">核心特点</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul class="foot-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="mailto:service@oujianghuangdie.example">邮件联系</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 欧姜黄谍 版权所有 · 欧姜黄谍品牌官网 · 保留所有权利</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var grid = document.getElementById('productsGrid');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.product'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('resultHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var catOk = (activeCat === 'all') || item.dataset.cat === activeCat;
+      var kwOk = kw === '' || item.dataset.name.toLowerCase().indexOf(kw) > -1 || item.textContent.toLowerCase().indexOf(kw) > -1;
+      var visible = catOk && kwOk;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var existing = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!existing){
+        var d = document.createElement('div');
+        d.className = 'empty';
+        d.textContent = '没有找到符合条件的欧姜黄谍产品，请尝试更换关键词或切换分类。';
+        grid.appendChild(d);
+      }
+      hint.textContent = '未匹配到产品';
+    }else{
+      if(existing) existing.remove();
+      hint.textContent = '共 ' + shown + ' 款产品';
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这款欧姜黄谍产品点赞' : '已取消点赞');
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该欧姜黄谍产品' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.acc').forEach(function(acc){
+    var q = acc.querySelector('.acc-q');
+    var a = acc.querySelector('.acc-a');
+    q.addEventListener('click', function(){
+      var open = acc.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var phone = document.getElementById('cphone').value.trim();
+    if(!name || !phone){
+      formMsg.textContent = '请填写称呼与联系电话后再提交。';
+      return;
+    }
+    formMsg.textContent = name + '，您的需求已提交，欧姜黄谍顾问将在一个工作日内与您联系。';
+    showToast('咨询已提交，感谢您的信任');
+    form.reset();
+  });
+
+  /* 复制链接 & 分享 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    }else{
+      showToast('可通过复制本页链接的方式分享给同事');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
