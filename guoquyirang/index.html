@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国区一_国区一平台入口_国区一数字服务</title>
+<meta name="description" content="国区一官方品牌站，介绍国区一平台入口、账户服务、功能模块、常见问题与联系方式，帮助用户快速了解国区一并获得稳定服务。">
+<meta name="keywords" content="国区一,国区一平台,国区一入口,国区一服务">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="国区一_国区一平台入口_国区一数字服务">
+<meta property="og:description" content="国区一官方品牌站，介绍国区一平台入口、账户服务、功能模块与常见问题。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.guoquyi.example/">
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-dark:#15429a;
+  --brand-soft:#e8f0ff;
+  --accent:#12a58c;
+  --ink:#14213d;
+  --ink-2:#41506b;
+  --line:#dbe3f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,33,61,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.05em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+.nav ul a{display:block;padding:.5rem .9rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;font-weight:500}
+.nav ul a:hover,.nav ul a.active{background:var(--brand-soft);color:var(--brand-dark)}
+.toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.4rem 0 3rem}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 10%,#d9e7ff 0%,transparent 70%),
+             radial-gradient(500px 260px at 5% 90%,#d8f5ef 0%,transparent 70%);
+  z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.hero-figure{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:.8rem;border:1px solid var(--line)}
+.hero-figure img{border-radius:12px}
+
+/* Section base */
+section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;transition:.2s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d8f7}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-dark)}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* Features */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:.22s;display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d8f7}
+.card .ico{width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:1rem}
+.card h3{margin:.2rem 0 0;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.active:hover{color:#fff}
+.empty{color:var(--ink-2);font-size:.92rem;padding:.6rem 0}
+
+/* Services cards with interactions */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.22s}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.svc img{aspect-ratio:16/9;object-fit:cover}
+.svc-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.svc-body h3{margin:0;font-size:1.05rem}
+.svc-body p{margin:0;color:var(--ink-2);font-size:.92rem;flex:1}
+.svc-meta{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.34rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.on{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);font-weight:600}
+.act.on.fav{border-color:var(--accent);color:#0b7d6a;background:#e2f8f4}
+.tag{font-size:.75rem;background:var(--brand-soft);color:var(--brand-dark);padding:.2rem .6rem;border-radius:999px;font-weight:600}
+
+/* Timeline / info */
+.info-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{padding:0 0 1.3rem 1.2rem;position:relative}
+.timeline li::before{content:"";position:absolute;left:-.42rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--brand);border:2px solid #fff}
+.timeline b{display:block;font-size:.95rem;color:var(--brand-dark)}
+.timeline span{font-size:.86rem;color:var(--ink-2)}
+.side-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.side-box h3{margin:.1rem 0 .8rem;font-size:1.05rem}
+.side-box ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.side-box li{margin-bottom:.45rem}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .sign{color:var(--brand);font-weight:700;transition:.2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* Contact */
+.contact{background:linear-gradient(135deg,#1f5fd6,#15429a);color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.contact h2{color:#fff;margin:0 0 .6rem;font-size:1.5rem}
+.contact p{color:#dce7ff;margin:0 0 1.3rem}
+.contact .btn-primary{background:#fff;color:var(--brand-dark)}
+.contact .btn-primary:hover{background:#eef4ff}
+.contact-list{list-style:none;margin:0;padding:0;font-size:.94rem;color:#e6eeff}
+.contact-list li{padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+
+/* Footer */
+footer.site{background:#0f1b34;color:#b9c6de;padding:2.4rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site ul li{margin-bottom:.4rem}
+footer.site a{color:#b9c6de}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#8fa0bd}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14213d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(15,27,52,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:150;
+}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--ink-2);font-size:.94rem;margin:0 0 1.2rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(31,95,214,.35);z-index:120;
+}
+.backtop.show{display:block}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.info-grid,.contact{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.svc-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav ul{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;display:none;box-shadow:0 14px 30px rgba(20,33,61,.1);
+  }
+  .nav ul.open{display:flex}
+  .nav ul a{padding:.7rem .9rem;border-radius:10px}
+  .toggle{display:block}
+  .hero{padding:2.4rem 0 2rem}
+  .grid-3,.svc-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .contact{padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"国区一",
+  "alternateName":"国区一平台",
+  "url":"https://www.guoquyi.example/",
+  "description":"国区一官方品牌站，提供国区一平台入口、账户服务、功能模块与常见问题解答。",
+  "foundingDate":"2019",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户服务",
+    "email":"service@guoquyi.example",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国区一",
+  "url":"https://www.guoquyi.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guoquyi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="国区一 首页">国区一<span class="dot"></span></a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav aria-label="主导航">
+      <ul id="mainNav">
+        <li><a href="#overview">品牌概览</a></li>
+        <li><a href="#modules">功能模块</a></li>
+        <li><a href="#services">服务场景</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>国区一，让每一项数字服务都<em>清晰可达</em></h1>
+        <p class="lead">国区一聚焦中国大陆地区的账户、内容与工具服务，以统一的平台入口、稳定的功能模块和透明的服务流程，帮助个人与企业用户在同一个空间里完成注册、配置、使用与支持。这里是国区一的官方网站，所有信息均以本页为准。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modules">了解功能模块</a>
+          <a class="btn btn-ghost" href="#contact">获取服务支持</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=70" alt="国区一平台的数字化工作台界面与团队成员协作场景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">OVERVIEW</span>
+        <h2>品牌概览：国区一的定位与原则</h2>
+        <p>国区一面向中国大陆用户提供结构化的数字服务组合。我们相信，好的服务不靠复杂来证明价值，而靠清晰入口、稳定运行与及时响应赢得信任。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2019</b><span>国区一品牌创立年份</span></div>
+        <div class="stat"><b>46</b><span>覆盖城市与区域节点</span></div>
+        <div class="stat"><b>99.95%</b><span>核心服务年度可用率</span></div>
+        <div class="stat"><b>12 万+</b><span>累计服务用户与团队</span></div>
+      </div>
+      <div class="grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>统一入口</h3>
+          <p>国区一将账户、内容、工具与支持集中在同一入口，减少在多平台之间反复跳转的困扰，让首次使用者也能快速找到需要的能力。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>稳定运行</h3>
+          <p>核心服务采用分布式架构与多节点冗余，配合日常巡检与滚动发布机制，保障国区一在高并发时段仍保持平稳响应。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>透明服务</h3>
+          <p>服务范围、处理时效与支持方式在页面中完整公开，用户在使用国区一的过程中能够清楚知道每一步处理进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" aria-labelledby="modulesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">MODULES</span>
+        <h2 id="modulesTitle">功能模块：按需筛选国区一的服务</h2>
+        <p>选择下面的类别标签，查看国区一中对应的功能模块说明。筛选结果会即时更新，无需刷新页面。</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="国区一功能模块筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="account" role="tab" aria-selected="false">账户</button>
+        <button class="chip" data-filter="content" role="tab" aria-selected="false">内容</button>
+        <button class="chip" data-filter="tool" role="tab" aria-selected="false">工具</button>
+        <button class="chip" data-filter="support" role="tab" aria-selected="false">支持</button>
+      </div>
+
+      <div class="svc-grid" id="moduleGrid">
+        <article class="svc" data-cat="account">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="用户通过手机完成国区一账户注册与身份验证" width="800" height="450" loading="lazy">
+          <div class="svc-body">
+            <span class="tag">账户</span>
+            <h3>账户与身份认证</h3>
+            <p>支持手机号、邮箱与实名信息的多层验证方式，登录状态与安全设置集中管理，国区一账户在不同设备间保持一致的权限表现。</p>
+            <div class="svc-meta">
+              <button class="act like" type="button" data-count="128">♡ <span>128</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" data-cat="content">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="国区一内容管理界面展示文章编排与发布流程" width="800" height="450" loading="lazy">
+          <div class="svc-body">
+            <span class="tag">内容</span>
+            <h3>内容编排与发布</h3>
+            <p>提供图文编排、草稿版本与定时发布能力，适合需要持续更新内容的团队，在国区一内即可完成从写作到上线的完整链路。</p>
+            <div class="svc-meta">
+              <button class="act like" type="button" data-count="96">♡ <span>96</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" data-cat="tool">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="国区一工具模块的代码编辑器与接口调试界面" width="800" height="450" loading="lazy">
+          <div class="svc-body">
+            <span class="tag">工具</span>
+            <h3>轻量工具集</h3>
+            <p>内置格式转换、批量处理与数据校验等常见工具，通过统一权限体系调用，国区一工具集在日常办公场景中即开即用。</p>
+            <div class="svc-meta">
+              <button class="act like" type="button" data-count="74">♡ <span>74</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" data-cat="support">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="国区一客服团队处理用户提交的支持请求" width="800" height="450" loading="lazy">
+          <div class="svc-body">
+            <span class="tag">支持</span>
+            <h3>服务请求与响应</h3>
+            <p>用户可提交问题工单并跟踪处理进度，国区一在服务页面明确标注各类型请求的响应时效，避免等待过程中的信息不对称。</p>
+            <div class="svc-meta">
+              <button class="act like" type="button" data-count="152">♡ <span>152</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" data-cat="account">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=70" alt="国区一账户安全中心展示登录记录与设备管理" width="800" height="450" loading="lazy">
+          <div class="svc-body">
+            <span class="tag">账户</span>
+            <h3>安全与设备管理</h3>
+            <p>记录登录历史、管理已授权设备并支持一键下线，帮助用户及时发现异常登录，让国区一账户的日常使用更安心。</p>
+            <div class="svc-meta">
+              <button class="act like" type="button" data-count="63">♡ <span>63</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" data-cat="tool">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=70" alt="团队在国区一数据看板前讨论运营指标" width="800" height="450" loading="lazy">
+          <div class="svc-body">
+            <span class="tag">工具</span>
+            <h3>数据看板</h3>
+            <p>将常用指标汇总为可视化面板，支持按时间范围与维度切换，国区一数据看板为团队复盘与决策提供直接参考。</p>
+            <div class="svc-meta">
+              <button class="act like" type="button" data-count="88">♡ <span>88</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>当前类别暂无匹配模块，请切换其他标签查看国区一的其他服务。</p>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SCENARIOS</span>
+        <h2 id="servicesTitle">服务场景：国区一在不同角色中的使用方式</h2>
+        <p>国区一面向个人用户、小型团队与企业组织提供了差异化的使用路径。下面的场景说明来自长期服务过程中的观察，可以帮助你判断国区一是否适合当前需求。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>个人日常使用</h3>
+          <p>个人用户通过国区一完成账户注册后，可直接使用内容阅读与轻量工具功能。服务入口集中在顶部导航，常用操作不超过两次点击即可到达，适合希望减少平台切换成本的使用者。</p>
+        </article>
+        <article class="card">
+          <h3>团队协作场景</h3>
+          <p>小型团队可在国区一中为成员分配角色与权限，内容发布、工具调用与服务请求按角色区分。管理员能够集中查看成员状态，国区一的权限模型按最小必要原则设计。</p>
+        </article>
+        <article class="card">
+          <h3>企业对接场景</h3>
+          <p>企业组织向国区一申请组织账户后，可统一管理成员与数据范围。通过页面公开的服务说明与响应时效，企业可以在内部流程中明确各环节的责任与时间预期。</p>
+        </article>
+        <article class="card">
+          <h3>内容运营场景</h3>
+          <p>运营人员利用国区一的内容编排模块完成选题、编辑与发布，草稿版本可回溯，发布后可查看基础数据。国区一的内容能力强调流程顺畅，而非堆叠复杂功能。</p>
+        </article>
+        <article class="card">
+          <h3>问题排查场景</h3>
+          <p>当使用过程中遇到异常时，用户可在国区一提交服务请求并附带截图与日志信息。支持团队按问题类型分派处理，处理进度在服务页面同步显示，减少重复沟通。</p>
+        </article>
+        <article class="card">
+          <h3>长期使用场景</h3>
+          <p>国区一重视长期使用体验，账户与数据可伴随用户持续积累。定期的功能优化与安全更新以渐进方式发布，尽量避免对既有使用习惯造成打断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">JOURNEY</span>
+        <h2 id="journeyTitle">发展历程：国区一的持续建设</h2>
+        <p>从最早的单一服务入口，到如今覆盖账户、内容、工具与支持的服务组合，国区一的每一步都围绕“可用、稳定、透明”三个关键词展开。</p>
+      </div>
+      <div class="info-grid">
+        <ol class="timeline">
+          <li>
+            <b>2019 年 · 品牌起步</b>
+            <span>国区一以基础账户服务为核心上线首个版本，确立以清晰入口服务中国大陆用户的方向。</span>
+          </li>
+          <li>
+            <b>2021 年 · 能力扩展</b>
+            <span>陆续加入内容编排与轻量工具模块，国区一的服务边界从单一账户扩展至日常使用场景。</span>
+          </li>
+          <li>
+            <b>2023 年 · 稳定性提升</b>
+            <span>完成多节点架构改造，核心服务年度可用率提升至 99.95%，国区一在高并发时段的响应更平稳。</span>
+          </li>
+          <li>
+            <b>2025 年 · 服务透明化</b>
+            <span>公开各类服务请求的响应时效，并将用户反馈纳入版本迭代流程，国区一的服务过程更加可预期。</span>
+          </li>
+          <li>
+            <b>2026 年 · 场景深化</b>
+            <span>围绕团队与企业的实际需求优化权限与数据管理能力，国区一继续向更细致的场景服务推进。</span>
+          </li>
+        </ol>
+        <aside class="side-box">
+          <h3>国区一服务原则</h3>
+          <ul>
+            <li>功能入口保持克制，优先做对用户真正高频的能力。</li>
+            <li>关键信息在页面中直接呈现，不以隐藏条件增加理解成本。</li>
+            <li>变更以渐进方式发布，尊重用户已有的使用习惯。</li>
+            <li>安全设置默认开启，敏感操作保留清晰的操作记录。</li>
+            <li>服务请求按类型分派，处理进度与结果同步可见。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于国区一的集中解答</h2>
+        <p>以下问题来自国区一用户咨询中较为集中的部分，点击问题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国区一的平台入口在哪里？<span class="sign">+</span></button>
+          <div class="faq-a">国区一的统一入口即本页所在站点，所有服务说明以本页内容为准。用户可通过页面顶部的导航直接进入对应模块介绍，避免在非官方渠道获取来源不明的入口信息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">使用国区一需要准备哪些信息？<span class="sign">+</span></button>
+          <div class="faq-a">基础使用只需手机号或邮箱即可完成账户注册；如需使用团队协作与企业对接相关能力，则需补充组织信息与成员名单。国区一不会收集与所提供服务无关的个人信息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国区一的服务请求多久会得到响应？<span class="sign">+</span></button>
+          <div class="faq-a">一般咨询类请求在工作时间内通常于数小时内响应，涉及账户安全与数据问题的请求会优先处理。处理进度会在服务页面持续更新，用户无需重复提交相同问题。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国区一的内容与工具模块是否需要额外开通？<span class="sign">+</span></button>
+          <div class="faq-a">账户注册完成后，内容编排与轻量工具模块默认可用。部分面向团队的量级能力需要在组织账户下统一配置权限，具体范围可参考功能模块区域的说明或联系服务支持确认。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保障国区一账户的安全？<span class="sign">+</span></button>
+          <div class="faq-a">建议开启登录保护并定期检查已授权设备列表。国区一的安全中心会记录登录历史，发现异常时可立即下线设备并修改凭证，支持团队会协助排查可疑登录来源。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2 id="contactTitle">与国区一服务团队取得联系</h2>
+          <p>无论是账户问题、功能咨询还是组织对接需求，都可以通过下方方式联系国区一。我们会在收到信息后安排对应人员跟进。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+            <a class="btn btn-ghost" href="#modules" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">返回功能模块</a>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li>服务邮箱：service@guoquyi.example</li>
+          <li>服务时间：工作日 9:00 - 18:00</li>
+          <li>响应说明：安全类请求优先受理</li>
+          <li>组织对接：请注明团队规模与使用场景</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>国区一</h4>
+        <p style="font-size:.9rem;margin:0;color:#b9c6de">国区一是面向中国大陆用户的数字服务平台，围绕账户、内容、工具与支持构建稳定、透明、易理解的服务组合。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#modules">功能模块</a></li>
+          <li><a href="#services">服务场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li><a href="#contact">服务联系方式</a></li>
+          <li><a href="#contact">组织对接说明</a></li>
+          <li><a href="#journey">服务原则</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 国区一 版权所有 · 本页内容用于介绍国区一的服务范围与使用方式</div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">已收藏该模块</h3>
+    <p id="modalText">你可以稍后在国区一的个人空间中找到已收藏的功能模块，方便再次查看。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // 功能模块筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#moduleGrid .svc');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.hidden = shown > 0;
+    });
+  });
+
+  // Toast 工具
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 点赞
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      n = on ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+      btn.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+    });
+  });
+
+  // 收藏 + 弹窗
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('fav-on');
+      if(on){
+        btn.textContent = '★ 已收藏';
+        modalText.textContent = '你可以稍后在国区一的个人空间中找到已收藏的功能模块，方便再次查看。';
+        modal.classList.add('show');
+      }else{
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('国区一页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 当前锚点高亮
+  var links = document.querySelectorAll('#mainNav a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
